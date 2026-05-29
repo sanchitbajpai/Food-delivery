@@ -1,0 +1,59 @@
+# Expo
+.expo/
+.expo-shared/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# Node modules
+node_modules/
+.yarn/cache/
+.yarn/installed-state
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build output
+build/
+dist/
+out/
+*.o
+*.so
+*.a
+*.dylib
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE specific
+*.iml
+*.sublime-project
+*.sublime-workspace
